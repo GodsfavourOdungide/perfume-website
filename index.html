@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Perfume</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- AI Creaton -->
+    <header>
+      <h1>Luxury Scents</h1>
+      <p>Discover the fragrance that defines you</p>
+    </header>
+
+    <section class="hero">
+      <button onclick="movePerfume()">Show Perfume Animation</button>
+
+      <div id="container">
+        <div id="perfume">🌸</div>
+      </div>
+    </section>
+
+    <section class="products">
+      <div class="card">
+        <h3>Rose Essence</h3>
+        <p>Fresh floral fragrance.</p>
+      </div>
+
+      <div class="card">
+        <h3>Royal Oud</h3>
+        <p>Luxury woody scent.</p>
+      </div>
+
+      <div class="card">
+        <h3>Ocean Mist</h3>
+        <p>Cool and refreshing.</p>
+      </div>
+    </section>
+
+    <!--  PERSONAL WORK AND LEARNING -->
+
+    <!-- Clock Creation -->
+
+    <h2 id="clock"></h2>
+
+    <script>
+      function updateClock() {
+        const now = new Date();
+
+        document.getElementById("clock").textContent = now.toLocaleTimeString();
+      }
+
+      setInterval(updateClock, 1000);
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

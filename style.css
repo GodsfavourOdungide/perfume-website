@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f4ef;
+}
+
+header {
+  background: #1f1f1f;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  padding: 12px 20px;
+  background: #d4a017;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+button:hover {
+  background: #b8860b;
+}
+
+#container {
+  width: 600px;
+  height: 250px;
+  margin: auto;
+  position: relative;
+  background: #fff;
+  border: 3px solid #d4a017;
+  overflow: hidden;
+}
+
+#perfume {
+  width: 60px;
+  height: 60px;
+  background: pink;
+  border-radius: 50%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 220px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
